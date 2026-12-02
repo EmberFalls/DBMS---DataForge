@@ -1,5 +1,28 @@
 # DataForge — MySQL usage
 
+## Interactive terminal picker
+
+From the project folder in Windows Command Prompt, activate the virtual environment and
+run the converter without an input filename:
+
+```bat
+cd /d "E:\python_projects\DBMS - DataForge"
+.venv\Scripts\activate.bat
+python converter\main.py
+```
+
+DataForge lists supported files (`.csv`, `.tsv`, `.xlsx`, `.txt`, `.json`) found under
+`converter\demo_inputs`, including files in its dataset subfolders. Enter a number to
+choose a file, then enter a MySQL table prefix or press Enter to use the filename. It
+prompts for the MySQL password and imports into the configured database (default:
+`dataforge`). The picker is displayed as a table and skips `record_counts.json` metadata.
+After a successful import, DataForge prints the created table names in a MySQL `SHOW TABLES`
+style list (names only, no row contents). Enter `0` or `Q` at the file prompt to exit without
+importing.
+
+To scan a different folder, pass `--demo-dir "path\to\folder"`. Direct conversion by
+filename remains available; pass that file path before any options.
+
 The implemented converter targets an existing MySQL database; it does not create a SQLite
 `.db` file. Install dependencies, then run from the repository root:
 

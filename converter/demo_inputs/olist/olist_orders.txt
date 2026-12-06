@@ -1,0 +1,630 @@
+customer_id: 3c25754d740689baf315fde841fe8062
+order_status: delivered
+order_purchase_timestamp: 2018-05-17 16:35:33
+order_approved_at: 2018-05-17 23:33:34
+order_delivered_carrier_date: 2018-05-18 14:31:00
+order_delivered_customer_date: 2018-05-21 20:19:53
+order_estimated_delivery_date: 2018-05-30 00:00:00
+id: ec02fec9423ae39b2f91ff964bdfd87c
+customers: [{"customer_id": "3c25754d740689baf315fde841fe8062", "customer_unique_id": "f4ffa053a9a1db666a87c39fbe416967", "customer_zip_code_prefix": "06766", "customer_city": "taboao da serra", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "727a46f0b58a9ef165af9f7ebcfebfa9", "seller_id": "e9779976487b77c6d4ac45f75ec7afe9", "shipping_limit_date": "2018-05-24 23:31:18", "price": "19.49", "freight_value": "7.87"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "27.36"}]
+reviews: [{"review_id": "5f5654a69bd184101f469579a75232b5", "review_score": "2", "review_creation_date": "2018-05-22 00:00:00", "review_answer_timestamp": "2018-05-24 23:44:06"}]
+products: [{"product_id": "727a46f0b58a9ef165af9f7ebcfebfa9", "product_category_name": "esporte_lazer", "product_name_lenght": "33", "product_description_lenght": "1440", "product_photos_qty": "3", "product_weight_g": "200", "product_length_cm": "19", "product_height_cm": "19", "product_width_cm": "19"}]
+sellers: [{"seller_id": "e9779976487b77c6d4ac45f75ec7afe9", "seller_zip_code_prefix": "11701", "seller_city": "praia grande", "seller_state": "SP"}]
+---
+customer_id: ab374b1de7b43e4c22708b9a10eeff06
+order_status: delivered
+order_purchase_timestamp: 2017-04-08 17:30:18
+order_approved_at: 2017-04-08 17:42:14
+order_delivered_carrier_date: 2017-04-13 04:57:49
+order_delivered_customer_date: 2017-04-18 11:19:58
+order_estimated_delivery_date: 2017-05-02 00:00:00
+id: f909a30204df41fa3c27e9490f536aa8
+customers: [{"customer_id": "ab374b1de7b43e4c22708b9a10eeff06", "customer_unique_id": "d2787659f877383116444577ad10a5d9", "customer_zip_code_prefix": "13495", "customer_city": "iracemapolis", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "8b8b4d3f77864f6e8f6b35fc23ff63ca", "seller_id": "385799a1cddbd26dfeb9157356a42282", "shipping_limit_date": "2017-04-13 17:42:14", "price": "91.99", "freight_value": "11.25"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "2", "payment_value": "103.24"}]
+reviews: [{"review_id": "48df31b6476e8ea5cac7ea76623d726d", "review_score": "5", "review_creation_date": "2017-04-19 00:00:00", "review_answer_timestamp": "2017-04-22 22:21:02"}]
+products: [{"product_id": "8b8b4d3f77864f6e8f6b35fc23ff63ca", "product_category_name": "esporte_lazer", "product_name_lenght": "60", "product_description_lenght": "723", "product_photos_qty": "1", "product_weight_g": "600", "product_length_cm": "50", "product_height_cm": "12", "product_width_cm": "18"}]
+sellers: [{"seller_id": "385799a1cddbd26dfeb9157356a42282", "seller_zip_code_prefix": "04676", "seller_city": "sao paulo", "seller_state": "SP"}]
+---
+customer_id: 986c90c93b95ce4d823f9396c9a25751
+order_status: delivered
+order_purchase_timestamp: 2018-03-22 15:00:34
+order_approved_at: 2018-03-22 15:40:26
+order_delivered_carrier_date: 2018-04-10 18:49:24
+order_delivered_customer_date: 2018-05-18 12:41:46
+order_estimated_delivery_date: 2018-04-23 00:00:00
+id: ddb831adbe504c02601f03328420af4d
+customers: [{"customer_id": "986c90c93b95ce4d823f9396c9a25751", "customer_unique_id": "9c2922aa6d178bbf7050f821c3a3c62c", "customer_zip_code_prefix": "45600", "customer_city": "itabuna", "customer_state": "BA"}]
+items: [{"order_item_id": "1", "product_id": "fb09ab0eb676b60b254250a28fd46e10", "seller_id": "2eb70248d66e0e3ef83659f71b244378", "shipping_limit_date": "2018-04-03 15:31:19", "price": "169.90", "freight_value": "22.90"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "3", "payment_value": "192.80"}]
+reviews: [{"review_id": "4eaefa6ae4da462db720de6315e8f8df", "review_score": "1", "review_creation_date": "2018-04-25 00:00:00", "review_answer_timestamp": "2018-04-27 11:25:55"}]
+products: [{"product_id": "fb09ab0eb676b60b254250a28fd46e10", "product_category_name": "eletronicos", "product_name_lenght": "59", "product_description_lenght": "2526", "product_photos_qty": "3", "product_weight_g": "308", "product_length_cm": "20", "product_height_cm": "16", "product_width_cm": "17"}]
+sellers: [{"seller_id": "2eb70248d66e0e3ef83659f71b244378", "seller_zip_code_prefix": "13101", "seller_city": "campinas", "seller_state": "SP"}]
+---
+customer_id: 18b3ccdb39831edbfefc432e649d2585
+order_status: delivered
+order_purchase_timestamp: 2018-02-01 01:04:13
+order_approved_at: 2018-02-02 02:54:18
+order_delivered_carrier_date: 2018-02-03 02:04:00
+order_delivered_customer_date: 2018-02-16 17:19:06
+order_estimated_delivery_date: 2018-03-06 00:00:00
+id: 068306f3ae87b774e579eb36d5714ced
+customers: [{"customer_id": "18b3ccdb39831edbfefc432e649d2585", "customer_unique_id": "9ab7c789eafeac4e56c370df1172c933", "customer_zip_code_prefix": "87020", "customer_city": "maringa", "customer_state": "PR"}]
+items: [{"order_item_id": "1", "product_id": "8c591ab0ca519558779df02023177f44", "seller_id": "a1043bafd471dff536d0c462352beb48", "shipping_limit_date": "2018-02-08 02:54:18", "price": "120.00", "freight_value": "50.71"}]
+payments: [{"payment_sequential": "1", "payment_type": "boleto", "payment_installments": "1", "payment_value": "170.71"}]
+reviews: [{"review_id": "0ad2d3d83fe323431587bd92724a9d60", "review_score": "5", "review_creation_date": "2018-02-17 00:00:00", "review_answer_timestamp": "2018-02-17 19:38:12"}]
+products: [{"product_id": "8c591ab0ca519558779df02023177f44", "product_category_name": "ferramentas_jardim", "product_name_lenght": "47", "product_description_lenght": "1893", "product_photos_qty": "1", "product_weight_g": "6050", "product_length_cm": "20", "product_height_cm": "20", "product_width_cm": "20"}]
+sellers: [{"seller_id": "a1043bafd471dff536d0c462352beb48", "seller_zip_code_prefix": "37175", "seller_city": "ilicinea", "seller_state": "MG"}]
+---
+customer_id: da181e0b77b202c246e47de9c723ddf9
+order_status: delivered
+order_purchase_timestamp: 2018-07-21 16:04:17
+order_approved_at: 2018-07-21 16:15:12
+order_delivered_carrier_date: 2018-07-24 15:04:00
+order_delivered_customer_date: 2018-07-26 16:03:47
+order_estimated_delivery_date: 2018-08-01 00:00:00
+id: 94a4c515439bdf79c3380fd5372f516c
+customers: [{"customer_id": "da181e0b77b202c246e47de9c723ddf9", "customer_unique_id": "77cb7e6834fcba5aedaa7c92d17504e2", "customer_zip_code_prefix": "06333", "customer_city": "carapicuiba", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "7c4a8bec217df1de0df2b5aaf8175b65", "seller_id": "7040e82f899a04d1b434b795a43b4617", "shipping_limit_date": "2018-07-25 16:15:12", "price": "14.90", "freight_value": "7.39"}, {"order_item_id": "2", "product_id": "7c4a8bec217df1de0df2b5aaf8175b65", "seller_id": "7040e82f899a04d1b434b795a43b4617", "shipping_limit_date": "2018-07-25 16:15:12", "price": "14.90", "freight_value": "7.39"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "44.58"}]
+reviews: [{"review_id": "b3da4b344517efc1723d8a1ee17e58bd", "review_score": "5", "review_creation_date": "2018-07-27 00:00:00", "review_answer_timestamp": "2018-07-27 19:52:30"}]
+products: [{"product_id": "7c4a8bec217df1de0df2b5aaf8175b65", "product_category_name": "audio", "product_name_lenght": "58", "product_description_lenght": "675", "product_photos_qty": "2", "product_weight_g": "167", "product_length_cm": "16", "product_height_cm": "4", "product_width_cm": "11"}]
+sellers: [{"seller_id": "7040e82f899a04d1b434b795a43b4617", "seller_zip_code_prefix": "01026", "seller_city": "sao paulo", "seller_state": "SP"}]
+---
+customer_id: 672b9a8255ee2f11a2142bdba63ff045
+order_status: delivered
+order_purchase_timestamp: 2018-04-25 20:57:38
+order_approved_at: 2018-04-25 21:11:25
+order_delivered_carrier_date: 2018-05-29 12:28:00
+order_delivered_customer_date: 2018-06-07 19:48:50
+order_estimated_delivery_date: 2018-05-24 00:00:00
+id: 6c5d2796918878bf21ba842f8df0b57a
+customers: [{"customer_id": "672b9a8255ee2f11a2142bdba63ff045", "customer_unique_id": "529fccf40e0300d85e439a7afe2bf078", "customer_zip_code_prefix": "31260", "customer_city": "belo horizonte", "customer_state": "MG"}]
+items: [{"order_item_id": "1", "product_id": "30ed2f5bb848bade9d8906ef78dd880a", "seller_id": "6fd52c528dcb38be2eea044946b811f8", "shipping_limit_date": "2018-05-14 21:11:25", "price": "129.89", "freight_value": "16.88"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "3", "payment_value": "146.77"}]
+reviews: [{"review_id": "2b44ce582165d32190bea2bbdf650977", "review_score": "1", "review_creation_date": "2018-05-26 00:00:00", "review_answer_timestamp": "2018-05-28 09:44:09"}]
+products: [{"product_id": "30ed2f5bb848bade9d8906ef78dd880a", "product_category_name": "cama_mesa_banho", "product_name_lenght": "52", "product_description_lenght": "444", "product_photos_qty": "2", "product_weight_g": "1400", "product_length_cm": "50", "product_height_cm": "16", "product_width_cm": "16"}]
+sellers: [{"seller_id": "6fd52c528dcb38be2eea044946b811f8", "seller_zip_code_prefix": "08180", "seller_city": "sao paulo", "seller_state": "SP"}]
+---
+customer_id: a780fe4a7d5352de0e30ef4dcfbdc846
+order_status: delivered
+order_purchase_timestamp: 2018-06-07 20:35:11
+order_approved_at: 2018-06-08 20:34:31
+order_delivered_carrier_date: 2018-06-11 14:43:00
+order_delivered_customer_date: 2018-06-21 18:49:43
+order_estimated_delivery_date: 2018-07-19 00:00:00
+id: 0606be58306f48924f5b44a39cfab9ec
+customers: [{"customer_id": "a780fe4a7d5352de0e30ef4dcfbdc846", "customer_unique_id": "2aec204bfe4ca88dfd6ba1616a949354", "customer_zip_code_prefix": "66085", "customer_city": "belem", "customer_state": "PA"}]
+items: [{"order_item_id": "1", "product_id": "98e5d3ce2fa01b7829c3e1b1ae40646a", "seller_id": "17e34d8224d27a541263c4c64b11a56b", "shipping_limit_date": "2018-06-18 20:34:31", "price": "15.00", "freight_value": "37.04"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "52.04"}]
+reviews: [{"review_id": "c1c91114745808e3a387a188a3ee22e1", "review_score": "5", "review_creation_date": "2018-06-22 00:00:00", "review_answer_timestamp": "2018-06-22 23:09:45"}]
+products: [{"product_id": "98e5d3ce2fa01b7829c3e1b1ae40646a", "product_category_name": "informatica_acessorios", "product_name_lenght": "55", "product_description_lenght": "490", "product_photos_qty": "1", "product_weight_g": "150", "product_length_cm": "16", "product_height_cm": "18", "product_width_cm": "16"}]
+sellers: [{"seller_id": "17e34d8224d27a541263c4c64b11a56b", "seller_zip_code_prefix": "14085", "seller_city": "riberao preto", "seller_state": "SP"}]
+---
+customer_id: 2f8f5035dcf792e227ff708f37727f59
+order_status: delivered
+order_purchase_timestamp: 2017-08-25 16:19:33
+order_approved_at: 2017-08-25 16:30:18
+order_delivered_carrier_date: 2017-08-28 21:33:20
+order_delivered_customer_date: 2017-09-06 10:12:59
+order_estimated_delivery_date: 2017-09-19 00:00:00
+id: bf3430165136d2c023b361cdc0be0a6b
+customers: [{"customer_id": "2f8f5035dcf792e227ff708f37727f59", "customer_unique_id": "2cf2dcb322e069c5a6762c3a24bf9e70", "customer_zip_code_prefix": "21042", "customer_city": "rio de janeiro", "customer_state": "RJ"}]
+items: [{"order_item_id": "1", "product_id": "15859e3a8aaa3c192c10a91d8722abd5", "seller_id": "e5a38146df062edaf55c38afa99e42dc", "shipping_limit_date": "2017-08-31 16:30:18", "price": "314.97", "freight_value": "18.45"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "8", "payment_value": "333.42"}]
+reviews: [{"review_id": "5ce2b2598059dcff455de1ab604cf00c", "review_score": "3", "review_creation_date": "2017-09-07 00:00:00", "review_answer_timestamp": "2017-09-09 16:34:37"}]
+products: [{"product_id": "15859e3a8aaa3c192c10a91d8722abd5", "product_category_name": "beleza_saude", "product_name_lenght": "51", "product_description_lenght": "2795", "product_photos_qty": "5", "product_weight_g": "5650", "product_length_cm": "36", "product_height_cm": "26", "product_width_cm": "36"}]
+sellers: [{"seller_id": "e5a38146df062edaf55c38afa99e42dc", "seller_zip_code_prefix": "01233", "seller_city": "sao paulo", "seller_state": "SP"}]
+---
+customer_id: ada92c96092ff908efa7e8b90cac79c5
+order_status: delivered
+order_purchase_timestamp: 2018-07-08 11:32:41
+order_approved_at: 2018-07-08 11:45:39
+order_delivered_carrier_date: 2018-07-10 14:55:00
+order_delivered_customer_date: 2018-07-13 18:41:25
+order_estimated_delivery_date: 2018-08-01 00:00:00
+id: 7edec473f1cd19fe9a5fcc2b2290a7f7
+customers: [{"customer_id": "ada92c96092ff908efa7e8b90cac79c5", "customer_unique_id": "fcccbc352ce6661330985bb405e17c5c", "customer_zip_code_prefix": "19940", "customer_city": "ibirarema", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "4c7135793bfbc474845cef259450e694", "seller_id": "bf00385a5f7fc1ef39a13c2e9ee50a5f", "shipping_limit_date": "2018-07-19 11:45:39", "price": "17.90", "freight_value": "12.79"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "3", "payment_value": "30.69"}]
+reviews: [{"review_id": "10b69d2fb0148b46ebdb6ae5c6e7f15c", "review_score": "5", "review_creation_date": "2018-07-14 00:00:00", "review_answer_timestamp": "2018-07-14 23:23:27"}]
+products: [{"product_id": "4c7135793bfbc474845cef259450e694", "product_category_name": "telefonia", "product_name_lenght": "59", "product_description_lenght": "409", "product_photos_qty": "1", "product_weight_g": "200", "product_length_cm": "17", "product_height_cm": "17", "product_width_cm": "17"}]
+sellers: [{"seller_id": "bf00385a5f7fc1ef39a13c2e9ee50a5f", "seller_zip_code_prefix": "01224", "seller_city": "sao paulo", "seller_state": "SP"}]
+---
+customer_id: eef37fcb3ff9f4de67b5378e23df22ce
+order_status: delivered
+order_purchase_timestamp: 2017-06-19 20:45:51
+order_approved_at: 2017-06-21 02:23:49
+order_delivered_carrier_date: 2017-06-21 15:01:10
+order_delivered_customer_date: 2017-06-30 14:47:47
+order_estimated_delivery_date: 2017-07-07 00:00:00
+id: 0ce8dd4235e50ae2f8beff18c2ae0c26
+customers: [{"customer_id": "eef37fcb3ff9f4de67b5378e23df22ce", "customer_unique_id": "eb783987d9d9d01122c41189e639a052", "customer_zip_code_prefix": "38190", "customer_city": "sacramento", "customer_state": "MG"}]
+items: [{"order_item_id": "1", "product_id": "bee84ad17517656f609763f0b124c7e6", "seller_id": "0c8380b62e38e8a1e6adbeba7eb9688c", "shipping_limit_date": "2017-06-27 02:23:49", "price": "89.90", "freight_value": "14.36"}, {"order_item_id": "2", "product_id": "37ca4ae4320cdda8a0ef625049f4cb88", "seller_id": "0c8380b62e38e8a1e6adbeba7eb9688c", "shipping_limit_date": "2017-06-27 02:23:49", "price": "89.90", "freight_value": "14.36"}]
+payments: [{"payment_sequential": "1", "payment_type": "boleto", "payment_installments": "1", "payment_value": "208.52"}]
+reviews: [{"review_id": "ee14f40b1a44a5eff952d4ab42ae9c74", "review_score": "1", "review_creation_date": "2017-07-01 00:00:00", "review_answer_timestamp": "2017-07-01 23:18:11"}]
+products: [{"product_id": "37ca4ae4320cdda8a0ef625049f4cb88", "product_category_name": "cama_mesa_banho", "product_name_lenght": "51", "product_description_lenght": "690", "product_photos_qty": "1", "product_weight_g": "1900", "product_length_cm": "30", "product_height_cm": "20", "product_width_cm": "70"}, {"product_id": "bee84ad17517656f609763f0b124c7e6", "product_category_name": "cama_mesa_banho", "product_name_lenght": "59", "product_description_lenght": "685", "product_photos_qty": "1", "product_weight_g": "3250", "product_length_cm": "30", "product_height_cm": "20", "product_width_cm": "70"}]
+sellers: [{"seller_id": "0c8380b62e38e8a1e6adbeba7eb9688c", "seller_zip_code_prefix": "37410", "seller_city": "tres coracoes", "seller_state": "MG"}]
+---
+customer_id: f94c9d68a66760b7e46248dec580e423
+order_status: delivered
+order_purchase_timestamp: 2018-05-17 21:56:38
+order_approved_at: 2018-05-18 17:55:25
+order_delivered_carrier_date: 2018-05-22 14:57:00
+order_delivered_customer_date: 2018-06-08 14:38:54
+order_estimated_delivery_date: 2018-06-13 00:00:00
+id: ea9c1cc0e0584ca0228d483668d95799
+customers: [{"customer_id": "f94c9d68a66760b7e46248dec580e423", "customer_unique_id": "f55facac8c40907f178c8cbb6e6aa845", "customer_zip_code_prefix": "96015", "customer_city": "pelotas", "customer_state": "RS"}]
+items: [{"order_item_id": "1", "product_id": "ac8af924237ed4591dc8d9b8c6a935f0", "seller_id": "5670f4db5b62c43d542e1b2d56b0cf7c", "shipping_limit_date": "2018-05-24 17:55:25", "price": "682.98", "freight_value": "27.36"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "6", "payment_value": "710.34"}]
+reviews: [{"review_id": "2d031eb8dcfce5497ffc5cebc649ed79", "review_score": "5", "review_creation_date": "2018-06-09 00:00:00", "review_answer_timestamp": "2018-06-09 22:36:02"}]
+products: [{"product_id": "ac8af924237ed4591dc8d9b8c6a935f0", "product_category_name": "perfumaria", "product_name_lenght": "41", "product_description_lenght": "2282", "product_photos_qty": "4", "product_weight_g": "6100", "product_length_cm": "30", "product_height_cm": "40", "product_width_cm": "30"}]
+sellers: [{"seller_id": "5670f4db5b62c43d542e1b2d56b0cf7c", "seller_zip_code_prefix": "03694", "seller_city": "sao paulo", "seller_state": "SP"}]
+---
+customer_id: a56e946b1a51b5f351a804c5a3fb0a8e
+order_status: delivered
+order_purchase_timestamp: 2018-07-01 11:05:08
+order_approved_at: 2018-07-05 16:26:38
+order_delivered_carrier_date: 2018-07-05 15:03:00
+order_delivered_customer_date: 2018-07-14 00:08:23
+order_estimated_delivery_date: 2018-08-01 00:00:00
+id: 421bc5d68665463cbb939db50847894d
+customers: [{"customer_id": "a56e946b1a51b5f351a804c5a3fb0a8e", "customer_unique_id": "bb68ab36f08cea9dece50c4d5f63e1ca", "customer_zip_code_prefix": "78320", "customer_city": "juina", "customer_state": "MT"}]
+items: [{"order_item_id": "1", "product_id": "0412ec72192f1d85e92047c0773434ec", "seller_id": "f5a590cf36251cf1162ea35bef76fe84", "shipping_limit_date": "2018-07-09 08:32:27", "price": "830.00", "freight_value": "133.69"}, {"order_item_id": "2", "product_id": "0412ec72192f1d85e92047c0773434ec", "seller_id": "f5a590cf36251cf1162ea35bef76fe84", "shipping_limit_date": "2018-07-09 08:32:27", "price": "830.00", "freight_value": "133.69"}]
+payments: [{"payment_sequential": "1", "payment_type": "boleto", "payment_installments": "1", "payment_value": "1927.38"}]
+reviews: [{"review_id": "843c2e1362b9d93dfb58de1f98ae1559", "review_score": "5", "review_creation_date": "2018-07-15 00:00:00", "review_answer_timestamp": "2018-07-16 19:59:06"}]
+products: [{"product_id": "0412ec72192f1d85e92047c0773434ec", "product_category_name": "instrumentos_musicais", "product_name_lenght": "58", "product_description_lenght": "1202", "product_photos_qty": "2", "product_weight_g": "15400", "product_length_cm": "45", "product_height_cm": "20", "product_width_cm": "100"}]
+sellers: [{"seller_id": "f5a590cf36251cf1162ea35bef76fe84", "seller_zip_code_prefix": "09720", "seller_city": "sao bernardo do campo", "seller_state": "SP"}]
+---
+customer_id: 172de5a82ba2a67eb20621c2e4b4e34d
+order_status: delivered
+order_purchase_timestamp: 2017-05-08 17:34:29
+order_approved_at: 2017-05-09 09:35:45
+order_delivered_carrier_date: 2017-05-09 13:48:26
+order_delivered_customer_date: 2017-05-18 11:14:52
+order_estimated_delivery_date: 2017-05-29 00:00:00
+id: 9562b424b05978a493db2a5122ecab1f
+customers: [{"customer_id": "172de5a82ba2a67eb20621c2e4b4e34d", "customer_unique_id": "b918da4934c7eabcda6e45b4e18aba53", "customer_zip_code_prefix": "07124", "customer_city": "guarulhos", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "9f684ef1e31358afd3d4ce991c576e2e", "seller_id": "d20b021d3efdf267a402c402a48ea64b", "shipping_limit_date": "2017-05-15 09:35:45", "price": "46.99", "freight_value": "12.69"}]
+payments: [{"payment_sequential": "1", "payment_type": "boleto", "payment_installments": "1", "payment_value": "59.68"}]
+reviews: [{"review_id": "c41bd21983e298a240410ebb391bf075", "review_score": "5", "review_creation_date": "2017-05-19 00:00:00", "review_answer_timestamp": "2017-05-21 03:04:35"}]
+products: [{"product_id": "9f684ef1e31358afd3d4ce991c576e2e", "product_category_name": "moveis_decoracao", "product_name_lenght": "63", "product_description_lenght": "517", "product_photos_qty": "2", "product_weight_g": "900", "product_length_cm": "80", "product_height_cm": "10", "product_width_cm": "60"}]
+sellers: [{"seller_id": "d20b021d3efdf267a402c402a48ea64b", "seller_zip_code_prefix": "14940", "seller_city": "ibitinga", "seller_state": "SP"}]
+---
+customer_id: 76a92cce5cda9a3ffce1f9878a36f05f
+order_status: delivered
+order_purchase_timestamp: 2018-03-28 00:25:55
+order_approved_at: 2018-03-28 00:35:21
+order_delivered_carrier_date: 2018-03-28 22:08:58
+order_delivered_customer_date: 2018-04-16 17:14:26
+order_estimated_delivery_date: 2018-04-19 00:00:00
+id: b434987762763bf0d2d94d288374e90d
+customers: [{"customer_id": "76a92cce5cda9a3ffce1f9878a36f05f", "customer_unique_id": "04547212cbf1728ac927152c5fcd0860", "customer_zip_code_prefix": "38702", "customer_city": "patos de minas", "customer_state": "MG"}]
+items: [{"order_item_id": "1", "product_id": "ddfadaea6a7a133ae1254ef6221fb4a3", "seller_id": "da8622b14eb17ae2831f4ac5b9dab84a", "shipping_limit_date": "2018-04-03 00:35:21", "price": "279.90", "freight_value": "35.50"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "4", "payment_value": "315.40"}]
+reviews: [{"review_id": "aa2622fc261dcbfeecef6bd459e90027", "review_score": "4", "review_creation_date": "2018-04-17 00:00:00", "review_answer_timestamp": "2018-04-17 21:32:13"}]
+products: [{"product_id": "ddfadaea6a7a133ae1254ef6221fb4a3", "product_category_name": "cama_mesa_banho", "product_name_lenght": "60", "product_description_lenght": "270", "product_photos_qty": "1", "product_weight_g": "3500", "product_length_cm": "48", "product_height_cm": "13", "product_width_cm": "40"}]
+sellers: [{"seller_id": "da8622b14eb17ae2831f4ac5b9dab84a", "seller_zip_code_prefix": "13405", "seller_city": "piracicaba", "seller_state": "SP"}]
+---
+customer_id: 912bee72812fad679d82c1178f108ae8
+order_status: delivered
+order_purchase_timestamp: 2018-05-01 20:40:43
+order_approved_at: 2018-05-01 20:55:43
+order_delivered_carrier_date: 2018-05-02 07:12:00
+order_delivered_customer_date: 2018-05-08 18:38:48
+order_estimated_delivery_date: 2018-06-06 00:00:00
+id: adaca9317c371ba7096be58316138384
+customers: [{"customer_id": "912bee72812fad679d82c1178f108ae8", "customer_unique_id": "4c5200f7d135c94fcd304cdd0af9837a", "customer_zip_code_prefix": "22031", "customer_city": "rio de janeiro", "customer_state": "RJ"}]
+items: [{"order_item_id": "1", "product_id": "4a1ccd2d546bbea7809a0cf98863eb50", "seller_id": "b1a81260566c1bac3114a6d124413f27", "shipping_limit_date": "2018-05-07 20:55:43", "price": "189.90", "freight_value": "24.26"}, {"order_item_id": "2", "product_id": "b046862b2553fe4962392cdc93a2ae93", "seller_id": "b1a81260566c1bac3114a6d124413f27", "shipping_limit_date": "2018-05-07 20:55:43", "price": "189.90", "freight_value": "24.26"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "3", "payment_value": "428.32"}]
+reviews: [{"review_id": "b7cd17c7010872389323cf9ceac6af02", "review_score": "5", "review_creation_date": "2018-05-09 00:00:00", "review_answer_timestamp": "2018-05-17 11:00:42"}]
+products: [{"product_id": "4a1ccd2d546bbea7809a0cf98863eb50", "product_category_name": "malas_acessorios", "product_name_lenght": "43", "product_description_lenght": "1480", "product_photos_qty": "5", "product_weight_g": "900", "product_length_cm": "25", "product_height_cm": "50", "product_width_cm": "30"}, {"product_id": "b046862b2553fe4962392cdc93a2ae93", "product_category_name": "malas_acessorios", "product_name_lenght": "47", "product_description_lenght": "1479", "product_photos_qty": "1", "product_weight_g": "850", "product_length_cm": "25", "product_height_cm": "50", "product_width_cm": "30"}]
+sellers: [{"seller_id": "b1a81260566c1bac3114a6d124413f27", "seller_zip_code_prefix": "99500", "seller_city": "carazinho", "seller_state": "RS"}]
+---
+customer_id: 5f0791349a42a9335072ed6b5400e795
+order_status: delivered
+order_purchase_timestamp: 2018-08-03 11:21:24
+order_approved_at: 2018-08-03 11:35:22
+order_delivered_carrier_date: 2018-08-03 14:45:00
+order_delivered_customer_date: 2018-08-10 02:38:44
+order_estimated_delivery_date: 2018-08-20 00:00:00
+id: 7d3641e32d8be63b62c24a62992e6e56
+customers: [{"customer_id": "5f0791349a42a9335072ed6b5400e795", "customer_unique_id": "9f06a048c00afea13c0d66352dbf4d10", "customer_zip_code_prefix": "05465", "customer_city": "sao paulo", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "2bcade3be09c837c06332d0aac506d23", "seller_id": "7299e27ed73d2ad986de7f7c77d919fa", "shipping_limit_date": "2018-08-07 11:35:22", "price": "209.99", "freight_value": "19.57"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "229.56"}]
+reviews: [{"review_id": "eddf1afb099e087b852762ebb4635866", "review_score": "5", "review_creation_date": "2018-08-10 00:00:00", "review_answer_timestamp": "2018-08-13 17:16:38"}]
+products: [{"product_id": "2bcade3be09c837c06332d0aac506d23", "product_category_name": "esporte_lazer", "product_name_lenght": "50", "product_description_lenght": "970", "product_photos_qty": "2", "product_weight_g": "400", "product_length_cm": "25", "product_height_cm": "15", "product_width_cm": "20"}]
+sellers: [{"seller_id": "7299e27ed73d2ad986de7f7c77d919fa", "seller_zip_code_prefix": "38440", "seller_city": "araguari", "seller_state": "MG"}]
+---
+customer_id: bf3acde8a49fdbb80ab6fa27649203ac
+order_status: delivered
+order_purchase_timestamp: 2017-06-19 00:32:58
+order_approved_at: 2017-06-20 10:55:11
+order_delivered_carrier_date: 2017-06-23 11:12:12
+order_delivered_customer_date: 2017-06-28 15:29:51
+order_estimated_delivery_date: 2017-07-19 00:00:00
+id: 52f615efc72a6f22cdec7e16571e08cc
+customers: [{"customer_id": "bf3acde8a49fdbb80ab6fa27649203ac", "customer_unique_id": "73127903e88109f109d03cf2b8cbf6fe", "customer_zip_code_prefix": "91760", "customer_city": "porto alegre", "customer_state": "RS"}]
+items: [{"order_item_id": "1", "product_id": "759d6e247dae636cc8e135f50052865e", "seller_id": "7c67e1448b00f6e969d365cea6b010ab", "shipping_limit_date": "2017-06-30 10:55:11", "price": "159.99", "freight_value": "43.32"}]
+payments: [{"payment_sequential": "1", "payment_type": "boleto", "payment_installments": "1", "payment_value": "203.31"}]
+reviews: [{"review_id": "065a5ceacc5b27e608b73414f92890aa", "review_score": "4", "review_creation_date": "2017-06-29 00:00:00", "review_answer_timestamp": "2017-06-30 21:18:40"}]
+products: [{"product_id": "759d6e247dae636cc8e135f50052865e", "product_category_name": "moveis_escritorio", "product_name_lenght": "55", "product_description_lenght": "1286", "product_photos_qty": "1", "product_weight_g": "9125", "product_length_cm": "57", "product_height_cm": "55", "product_width_cm": "22"}]
+sellers: [{"seller_id": "7c67e1448b00f6e969d365cea6b010ab", "seller_zip_code_prefix": "08577", "seller_city": "itaquaquecetuba", "seller_state": "SP"}]
+---
+customer_id: 61eb73b3aa56811b865abef59f7ef640
+order_status: delivered
+order_purchase_timestamp: 2018-05-29 21:46:07
+order_approved_at: 2018-05-30 16:16:09
+order_delivered_carrier_date: 2018-06-01 13:23:00
+order_delivered_customer_date: 2018-06-11 20:28:34
+order_estimated_delivery_date: 2018-07-04 00:00:00
+id: ff54b9c09ea01ff4a6998163e9822b79
+customers: [{"customer_id": "61eb73b3aa56811b865abef59f7ef640", "customer_unique_id": "2cf1b13d236cbffe7a3e1857136982b1", "customer_zip_code_prefix": "72235", "customer_city": "brasilia", "customer_state": "DF"}]
+items: [{"order_item_id": "1", "product_id": "aa20709d44e96059764f1b0386d3bcfa", "seller_id": "fa1c13f2614d7b5c4749cbc52fecda94", "shipping_limit_date": "2018-06-07 16:16:09", "price": "499.90", "freight_value": "19.47"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "10", "payment_value": "519.37"}]
+reviews: [{"review_id": "820734faad1c58c9bed9de28450aab06", "review_score": "5", "review_creation_date": "2018-06-12 00:00:00", "review_answer_timestamp": "2018-06-12 23:56:42"}]
+products: [{"product_id": "aa20709d44e96059764f1b0386d3bcfa", "product_category_name": "relogios_presentes", "product_name_lenght": "48", "product_description_lenght": "692", "product_photos_qty": "2", "product_weight_g": "550", "product_length_cm": "16", "product_height_cm": "11", "product_width_cm": "11"}]
+sellers: [{"seller_id": "fa1c13f2614d7b5c4749cbc52fecda94", "seller_zip_code_prefix": "13170", "seller_city": "sumare", "seller_state": "SP"}]
+---
+customer_id: bfa14233442fe7379952ddfae5b270c8
+order_status: delivered
+order_purchase_timestamp: 2018-02-09 17:21:16
+order_approved_at: 2018-02-09 17:35:32
+order_delivered_carrier_date: 2018-02-14 15:27:02
+order_delivered_customer_date: 2018-02-15 23:09:39
+order_estimated_delivery_date: 2018-02-23 00:00:00
+id: ee85f68477a9f40e6229ffb383a21d72
+customers: [{"customer_id": "bfa14233442fe7379952ddfae5b270c8", "customer_unique_id": "b03c7bc7f895e2b5555cd1771fff030a", "customer_zip_code_prefix": "05023", "customer_city": "sao paulo", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "3f04f0bdf227b179581f43ce42bed25a", "seller_id": "955fee9216a65b617aa5c0531780ce60", "shipping_limit_date": "2018-02-15 17:35:32", "price": "35.00", "freight_value": "9.34"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "44.34"}]
+reviews: [{"review_id": "6553b4db815a6926213b8a6bbfef1722", "review_score": "5", "review_creation_date": "2018-02-16 00:00:00", "review_answer_timestamp": "2018-02-18 19:02:20"}]
+products: [{"product_id": "3f04f0bdf227b179581f43ce42bed25a", "product_category_name": "esporte_lazer", "product_name_lenght": "59", "product_description_lenght": "635", "product_photos_qty": "9", "product_weight_g": "900", "product_length_cm": "60", "product_height_cm": "15", "product_width_cm": "15"}]
+sellers: [{"seller_id": "955fee9216a65b617aa5c0531780ce60", "seller_zip_code_prefix": "04782", "seller_city": "sao paulo", "seller_state": "SP"}]
+---
+customer_id: 29fe805fdb52514ef2b8cd76491d1bba
+order_status: delivered
+order_purchase_timestamp: 2018-01-09 08:52:54
+order_approved_at: 2018-01-09 09:08:29
+order_delivered_carrier_date: 2018-01-09 16:15:00
+order_delivered_customer_date: 2018-01-18 19:52:51
+order_estimated_delivery_date: 2018-02-05 00:00:00
+id: 01b4a2ad3420c19a1c7c402513e7725c
+customers: [{"customer_id": "29fe805fdb52514ef2b8cd76491d1bba", "customer_unique_id": "ce6739893b38038e0a51a8c8654b1774", "customer_zip_code_prefix": "35500", "customer_city": "divinopolis", "customer_state": "MG"}]
+items: [{"order_item_id": "1", "product_id": "e350532acfc2ee911b6dcf1029dcb48d", "seller_id": "d1582f4043306e6b91afa6a8a884f898", "shipping_limit_date": "2018-01-16 09:08:29", "price": "110.00", "freight_value": "15.52"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "125.52"}]
+reviews: [{"review_id": "98ac0edcf4401c2087a8258023bf7c23", "review_score": "5", "review_creation_date": "2018-01-19 00:00:00", "review_answer_timestamp": "2018-01-20 08:58:12"}]
+products: [{"product_id": "e350532acfc2ee911b6dcf1029dcb48d", "product_category_name": "brinquedos", "product_name_lenght": "27", "product_description_lenght": "867", "product_photos_qty": "5", "product_weight_g": "300", "product_length_cm": "22", "product_height_cm": "6", "product_width_cm": "16"}]
+sellers: [{"seller_id": "d1582f4043306e6b91afa6a8a884f898", "seller_zip_code_prefix": "03445", "seller_city": "sao paulo", "seller_state": "SP"}]
+---
+customer_id: f31f6b6f82104984ce2ee05d9f9c755c
+order_status: delivered
+order_purchase_timestamp: 2017-11-22 16:06:05
+order_approved_at: 2017-11-22 16:26:29
+order_delivered_carrier_date: 2017-11-23 19:17:12
+order_delivered_customer_date: 2017-12-04 18:37:13
+order_estimated_delivery_date: 2017-12-13 00:00:00
+id: df473c5f4e43c7d63af78684cc44c521
+customers: [{"customer_id": "f31f6b6f82104984ce2ee05d9f9c755c", "customer_unique_id": "63dba92b86bb0f9ae0c8c881d3094b0f", "customer_zip_code_prefix": "33125", "customer_city": "santa luzia", "customer_state": "MG"}]
+items: [{"order_item_id": "1", "product_id": "53759a2ecddad2bb87a079a1f1519f73", "seller_id": "1f50f920176fa81dab994f9023523100", "shipping_limit_date": "2017-11-28 16:26:29", "price": "59.90", "freight_value": "17.67"}, {"order_item_id": "2", "product_id": "53759a2ecddad2bb87a079a1f1519f73", "seller_id": "1f50f920176fa81dab994f9023523100", "shipping_limit_date": "2017-11-28 16:26:29", "price": "59.90", "freight_value": "17.67"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "3", "payment_value": "155.14"}]
+reviews: [{"review_id": "ae62db5f9aa37b5bba57e062c45ad8f1", "review_score": "3", "review_creation_date": "2017-12-05 00:00:00", "review_answer_timestamp": "2017-12-06 10:35:48"}]
+products: [{"product_id": "53759a2ecddad2bb87a079a1f1519f73", "product_category_name": "ferramentas_jardim", "product_name_lenght": "58", "product_description_lenght": "340", "product_photos_qty": "2", "product_weight_g": "1500", "product_length_cm": "30", "product_height_cm": "22", "product_width_cm": "30"}]
+sellers: [{"seller_id": "1f50f920176fa81dab994f9023523100", "seller_zip_code_prefix": "15025", "seller_city": "sao jose do rio preto", "seller_state": "SP"}]
+---
+customer_id: 337a8db159bfa694f3fdf52acafdd344
+order_status: delivered
+order_purchase_timestamp: 2018-02-28 18:06:46
+order_approved_at: 2018-03-02 02:16:03
+order_delivered_carrier_date: 2018-03-02 18:04:08
+order_delivered_customer_date: 2018-03-09 22:15:52
+order_estimated_delivery_date: 2018-03-28 00:00:00
+id: bc8206fa80d1bcd38257bd4550932b78
+customers: [{"customer_id": "337a8db159bfa694f3fdf52acafdd344", "customer_unique_id": "c9789f8b134367e211cec3d8c6478b10", "customer_zip_code_prefix": "79011", "customer_city": "campo grande", "customer_state": "MS"}]
+items: [{"order_item_id": "1", "product_id": "05a9dadb8402b6b7ae3dd28f7da187b5", "seller_id": "522620dcb18a6b31cd7bdf73665113a9", "shipping_limit_date": "2018-03-13 02:16:03", "price": "149.00", "freight_value": "28.42"}]
+payments: [{"payment_sequential": "1", "payment_type": "boleto", "payment_installments": "1", "payment_value": "177.42"}]
+reviews: [{"review_id": "c11891e6b705734b9ff6ada4f156b489", "review_score": "5", "review_creation_date": "2018-03-10 00:00:00", "review_answer_timestamp": "2018-03-13 12:11:24"}]
+products: [{"product_id": "05a9dadb8402b6b7ae3dd28f7da187b5", "product_category_name": "informatica_acessorios", "product_name_lenght": "59", "product_description_lenght": "3314", "product_photos_qty": "2", "product_weight_g": "2950", "product_length_cm": "20", "product_height_cm": "20", "product_width_cm": "20"}]
+sellers: [{"seller_id": "522620dcb18a6b31cd7bdf73665113a9", "seller_zip_code_prefix": "85801", "seller_city": "cascavel", "seller_state": "PR"}]
+---
+customer_id: 79e685c7b24294ea3ef5043b2a5e2300
+order_status: delivered
+order_purchase_timestamp: 2018-03-24 09:59:59
+order_approved_at: 2018-03-24 11:41:02
+order_delivered_carrier_date: 2018-03-27 23:54:44
+order_delivered_customer_date: 2018-04-05 14:22:40
+order_estimated_delivery_date: 2018-04-18 00:00:00
+id: 904122dde5546809eb8058e42e976ef1
+customers: [{"customer_id": "79e685c7b24294ea3ef5043b2a5e2300", "customer_unique_id": "d3e6520dde5fda9917fb56ffc3066d66", "customer_zip_code_prefix": "99040", "customer_city": "passo fundo", "customer_state": "RS"}]
+items: [{"order_item_id": "1", "product_id": "29d6d16a90eb88618b243dc8cf30822a", "seller_id": "a3f0b55de503387383c7b1de3ad7f678", "shipping_limit_date": "2018-03-29 11:32:43", "price": "198.90", "freight_value": "67.76"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "4", "payment_value": "266.66"}]
+reviews: [{"review_id": "d6a806a76b3f19fd814c8e12f43845aa", "review_score": "5", "review_creation_date": "2018-04-06 00:00:00", "review_answer_timestamp": "2018-04-06 18:09:05"}]
+products: [{"product_id": "29d6d16a90eb88618b243dc8cf30822a", "product_category_name": "malas_acessorios", "product_name_lenght": "50", "product_description_lenght": "389", "product_photos_qty": "3", "product_weight_g": "11200", "product_length_cm": "30", "product_height_cm": "56", "product_width_cm": "39"}]
+sellers: [{"seller_id": "a3f0b55de503387383c7b1de3ad7f678", "seller_zip_code_prefix": "82400", "seller_city": "curitiba", "seller_state": "PR"}]
+---
+customer_id: 70ac12541e9e59f1da7a858304c02a50
+order_status: delivered
+order_purchase_timestamp: 2017-08-25 12:10:41
+order_approved_at: 2017-08-26 02:15:50
+order_delivered_carrier_date: 2017-08-29 16:06:22
+order_delivered_customer_date: 2017-09-11 11:53:23
+order_estimated_delivery_date: 2017-09-21 00:00:00
+id: 49f879aa078787ff9ca5e831515407b9
+customers: [{"customer_id": "70ac12541e9e59f1da7a858304c02a50", "customer_unique_id": "0418227642b5942a44de7992bf2ed6bb", "customer_zip_code_prefix": "80730", "customer_city": "curitiba", "customer_state": "PR"}]
+items: [{"order_item_id": "1", "product_id": "98712b7f46e0fe4f4da2f7df1b9231a7", "seller_id": "7299e27ed73d2ad986de7f7c77d919fa", "shipping_limit_date": "2017-08-31 02:15:50", "price": "50.00", "freight_value": "16.79"}, {"order_item_id": "2", "product_id": "98712b7f46e0fe4f4da2f7df1b9231a7", "seller_id": "7299e27ed73d2ad986de7f7c77d919fa", "shipping_limit_date": "2017-08-31 02:15:50", "price": "50.00", "freight_value": "16.79"}]
+payments: [{"payment_sequential": "1", "payment_type": "boleto", "payment_installments": "1", "payment_value": "133.58"}]
+reviews: [{"review_id": "3c260965ce42c18e6908b38c28e2cdd7", "review_score": "5", "review_creation_date": "2017-09-12 00:00:00", "review_answer_timestamp": "2017-09-12 16:43:34"}]
+products: [{"product_id": "98712b7f46e0fe4f4da2f7df1b9231a7", "product_category_name": "eletroportateis", "product_name_lenght": "41", "product_description_lenght": "450", "product_photos_qty": "1", "product_weight_g": "350", "product_length_cm": "16", "product_height_cm": "16", "product_width_cm": "28"}]
+sellers: [{"seller_id": "7299e27ed73d2ad986de7f7c77d919fa", "seller_zip_code_prefix": "38440", "seller_city": "araguari", "seller_state": "MG"}]
+---
+customer_id: 31a8f6d679715fe19892aef333993c5b
+order_status: delivered
+order_purchase_timestamp: 2017-04-29 09:57:46
+order_approved_at: 2017-05-03 11:15:32
+order_delivered_carrier_date: 2017-05-04 13:08:35
+order_delivered_customer_date: 2017-05-10 05:36:41
+order_estimated_delivery_date: 2017-05-23 00:00:00
+id: ffdee14e5cab83563d890d93e1d16f74
+customers: [{"customer_id": "31a8f6d679715fe19892aef333993c5b", "customer_unique_id": "f81b8f53cb470ec7176b5a56fcf40606", "customer_zip_code_prefix": "88036", "customer_city": "florianopolis", "customer_state": "SC"}]
+items: [{"order_item_id": "1", "product_id": "44a34214a57dc373dcd80f54c919d006", "seller_id": "7008613ea464bad5cb9b83456e1e6a8f", "shipping_limit_date": "2017-05-09 11:15:32", "price": "29.50", "freight_value": "10.96"}]
+payments: [{"payment_sequential": "1", "payment_type": "boleto", "payment_installments": "1", "payment_value": "40.46"}]
+reviews: [{"review_id": "736eaa074590b8f369940b0e1ab2b0bd", "review_score": "5", "review_creation_date": "2017-05-11 00:00:00", "review_answer_timestamp": "2017-05-13 17:11:59"}]
+products: [{"product_id": "44a34214a57dc373dcd80f54c919d006", "product_category_name": "esporte_lazer", "product_name_lenght": "21", "product_description_lenght": "207", "product_photos_qty": "2", "product_weight_g": "350", "product_length_cm": "67", "product_height_cm": "15", "product_width_cm": "15"}]
+sellers: [{"seller_id": "7008613ea464bad5cb9b83456e1e6a8f", "seller_zip_code_prefix": "89460", "seller_city": "canoinhas", "seller_state": "SC"}]
+---
+customer_id: c2ba1add3e5b2df51357caedcf3ed04f
+order_status: delivered
+order_purchase_timestamp: 2017-10-02 16:29:42
+order_approved_at: 2017-10-02 16:49:21
+order_delivered_carrier_date: 2017-10-03 17:10:13
+order_delivered_customer_date: 2017-10-11 00:51:26
+order_estimated_delivery_date: 2017-10-27 00:00:00
+id: cd40bf01af63092e8abbe10a893710be
+customers: [{"customer_id": "c2ba1add3e5b2df51357caedcf3ed04f", "customer_unique_id": "313356b1d0c1460ef5ba54625e25d3fa", "customer_zip_code_prefix": "28625", "customer_city": "nova friburgo", "customer_state": "RJ"}]
+items: [{"order_item_id": "1", "product_id": "4cb6e86e1328e77e20b5f90771683cbe", "seller_id": "c3867b4666c7d76867627c2f7fb22e21", "shipping_limit_date": "2017-10-06 16:49:21", "price": "104.00", "freight_value": "17.98"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "2", "payment_value": "121.98"}]
+reviews: [{"review_id": "afaa45490680fe094419e77e71d56de4", "review_score": "5", "review_creation_date": "2017-10-12 00:00:00", "review_answer_timestamp": "2017-10-12 20:18:22"}]
+products: [{"product_id": "4cb6e86e1328e77e20b5f90771683cbe", "product_category_name": "esporte_lazer", "product_name_lenght": "46", "product_description_lenght": "728", "product_photos_qty": "1", "product_weight_g": "1100", "product_length_cm": "22", "product_height_cm": "27", "product_width_cm": "22"}]
+sellers: [{"seller_id": "c3867b4666c7d76867627c2f7fb22e21", "seller_zip_code_prefix": "14580", "seller_city": "guara", "seller_state": "SP"}]
+---
+customer_id: 4b92257e64f8b355f6bef19fe858a85b
+order_status: delivered
+order_purchase_timestamp: 2018-02-09 19:52:10
+order_approved_at: 2018-02-09 20:07:58
+order_delivered_carrier_date: 2018-02-14 13:09:29
+order_delivered_customer_date: 2018-02-26 17:23:34
+order_estimated_delivery_date: 2018-03-13 00:00:00
+id: 9d0e743a98942852dc5092952b91b470
+customers: [{"customer_id": "4b92257e64f8b355f6bef19fe858a85b", "customer_unique_id": "0c77ec2968933d58ee81f2e59d8b0ee3", "customer_zip_code_prefix": "99300", "customer_city": "soledade", "customer_state": "RS"}]
+items: [{"order_item_id": "1", "product_id": "2b4609f8948be18874494203496bc318", "seller_id": "cc419e0650a3c5ba77189a1882b7556a", "shipping_limit_date": "2018-02-19 19:07:58", "price": "89.99", "freight_value": "16.39"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "4", "payment_value": "106.38"}]
+reviews: [{"review_id": "acafc0f7039483a60940216280fe55e2", "review_score": "5", "review_creation_date": "2018-02-27 00:00:00", "review_answer_timestamp": "2018-02-27 22:36:43"}]
+products: [{"product_id": "2b4609f8948be18874494203496bc318", "product_category_name": "beleza_saude", "product_name_lenght": "59", "product_description_lenght": "492", "product_photos_qty": "3", "product_weight_g": "250", "product_length_cm": "22", "product_height_cm": "10", "product_width_cm": "18"}]
+sellers: [{"seller_id": "cc419e0650a3c5ba77189a1882b7556a", "seller_zip_code_prefix": "09015", "seller_city": "santo andre", "seller_state": "SP"}]
+---
+customer_id: 6f0faf0c625f77d650d4f31b80363617
+order_status: delivered
+order_purchase_timestamp: 2018-01-07 10:24:26
+order_approved_at: 2018-01-07 10:32:20
+order_delivered_carrier_date: 2018-01-10 22:41:31
+order_delivered_customer_date: 2018-01-19 03:09:19
+order_estimated_delivery_date: 2018-02-07 00:00:00
+id: 1fb143495c17f9d09e20b8016a8e5430
+customers: [{"customer_id": "6f0faf0c625f77d650d4f31b80363617", "customer_unique_id": "73da78eda27f160f2ed111e2916d162d", "customer_zip_code_prefix": "90480", "customer_city": "porto alegre", "customer_state": "RS"}]
+items: [{"order_item_id": "1", "product_id": "6f5a84d79bc9f79ecd9095e91fc47a2d", "seller_id": "2a7dc43cecabf23403078e2188437d1d", "shipping_limit_date": "2018-01-11 10:32:20", "price": "199.90", "freight_value": "17.65"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "3", "payment_value": "217.55"}]
+reviews: [{"review_id": "66e069de8fe2ec257001a81ef71edf9e", "review_score": "4", "review_creation_date": "2018-01-19 00:00:00", "review_answer_timestamp": "2018-01-21 18:33:22"}]
+products: [{"product_id": "6f5a84d79bc9f79ecd9095e91fc47a2d", "product_category_name": "esporte_lazer", "product_name_lenght": "59", "product_description_lenght": "261", "product_photos_qty": "3", "product_weight_g": "1100", "product_length_cm": "40", "product_height_cm": "2", "product_width_cm": "40"}]
+sellers: [{"seller_id": "2a7dc43cecabf23403078e2188437d1d", "seller_zip_code_prefix": "04142", "seller_city": "sao paulo", "seller_state": "SP"}]
+---
+customer_id: 283d0eb4207a04813b9606c33832b7c7
+order_status: delivered
+order_purchase_timestamp: 2017-03-28 17:37:00
+order_approved_at: 2017-03-29 17:45:10
+order_delivered_carrier_date: 2017-04-07 12:44:04
+order_delivered_customer_date: 2017-04-12 09:14:10
+order_estimated_delivery_date: 2017-04-26 00:00:00
+id: 0fd56515a590720800123e3d872a1a51
+customers: [{"customer_id": "283d0eb4207a04813b9606c33832b7c7", "customer_unique_id": "db98683c0f4cba7460c2685789c58c91", "customer_zip_code_prefix": "07173", "customer_city": "guarulhos", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "cee96128d25ffe3429e69452233838dd", "seller_id": "cfb1a033743668a192316f3c6d1d2671", "shipping_limit_date": "2017-04-07 17:45:10", "price": "26.00", "freight_value": "10.96"}, {"order_item_id": "2", "product_id": "8e312c483d79e02dbc1d68cce77e26c8", "seller_id": "cfb1a033743668a192316f3c6d1d2671", "shipping_limit_date": "2017-04-07 17:45:10", "price": "26.00", "freight_value": "10.96"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "7", "payment_value": "73.92"}]
+reviews: [{"review_id": "1751ff1c7a654cbb6b185fd78f7642b0", "review_score": "5", "review_creation_date": "2017-04-13 00:00:00", "review_answer_timestamp": "2017-04-16 23:06:09"}]
+products: [{"product_id": "8e312c483d79e02dbc1d68cce77e26c8", "product_category_name": "cama_mesa_banho", "product_name_lenght": "50", "product_description_lenght": "451", "product_photos_qty": "1", "product_weight_g": "500", "product_length_cm": "25", "product_height_cm": "5", "product_width_cm": "15"}, {"product_id": "cee96128d25ffe3429e69452233838dd", "product_category_name": "cama_mesa_banho", "product_name_lenght": "48", "product_description_lenght": "417", "product_photos_qty": "1", "product_weight_g": "266", "product_length_cm": "28", "product_height_cm": "5", "product_width_cm": "16"}]
+sellers: [{"seller_id": "cfb1a033743668a192316f3c6d1d2671", "seller_zip_code_prefix": "18110", "seller_city": "votorantim", "seller_state": "SP"}]
+---
+customer_id: f0654b836659036175a0103e9fcb2e4e
+order_status: delivered
+order_purchase_timestamp: 2018-05-30 10:58:06
+order_approved_at: 2018-05-30 11:10:13
+order_delivered_carrier_date: 2018-05-30 15:13:00
+order_delivered_customer_date: 2018-06-08 13:26:25
+order_estimated_delivery_date: 2018-07-03 00:00:00
+id: 1b3870263ab7aa66a5e2ca30df8fd3d7
+customers: [{"customer_id": "f0654b836659036175a0103e9fcb2e4e", "customer_unique_id": "1d5ce9d5c71fc935ec888aa182100703", "customer_zip_code_prefix": "04805", "customer_city": "sao paulo", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "092be1e8336fc404c57bd5970d056886", "seller_id": "cbd996ad3c1b7dc71fd0e5f5df9087e2", "shipping_limit_date": "2018-06-07 11:10:13", "price": "63.87", "freight_value": "13.81"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "77.68"}]
+reviews: [{"review_id": "6ad9dadbe5938122927699df79fc6b2d", "review_score": "5", "review_creation_date": "2018-06-09 00:00:00", "review_answer_timestamp": "2018-06-11 10:42:01"}]
+products: [{"product_id": "092be1e8336fc404c57bd5970d056886", "product_category_name": "alimentos", "product_name_lenght": "53", "product_description_lenght": "869", "product_photos_qty": "1", "product_weight_g": "750", "product_length_cm": "16", "product_height_cm": "12", "product_width_cm": "15"}]
+sellers: [{"seller_id": "cbd996ad3c1b7dc71fd0e5f5df9087e2", "seller_zip_code_prefix": "15081", "seller_city": "sao jose do rio preto", "seller_state": "SP"}]
+---
+customer_id: 17296c1b3fa2a73cc61cf32378a0a042
+order_status: delivered
+order_purchase_timestamp: 2018-01-20 23:27:24
+order_approved_at: 2018-01-23 03:39:33
+order_delivered_carrier_date: 2018-01-23 20:51:44
+order_delivered_customer_date: 2018-01-31 22:08:52
+order_estimated_delivery_date: 2018-02-22 00:00:00
+id: 4699ddfefc61852827c3bc751aff6873
+customers: [{"customer_id": "17296c1b3fa2a73cc61cf32378a0a042", "customer_unique_id": "9ad4ea7335d8855261df49867b57a722", "customer_zip_code_prefix": "28051", "customer_city": "campos dos goytacazes", "customer_state": "RJ"}]
+items: [{"order_item_id": "1", "product_id": "3dd2a17168ec895c781a9191c1e95ad7", "seller_id": "de722cd6dad950a92b7d4f82673f8833", "shipping_limit_date": "2018-01-29 03:39:33", "price": "149.90", "freight_value": "27.59"}]
+payments: [{"payment_sequential": "1", "payment_type": "boleto", "payment_installments": "1", "payment_value": "177.49"}]
+reviews: [{"review_id": "edf7c1b0b84477127f972d5ce038d134", "review_score": "5", "review_creation_date": "2018-02-21 00:00:00", "review_answer_timestamp": "2018-02-22 03:45:59"}]
+products: [{"product_id": "3dd2a17168ec895c781a9191c1e95ad7", "product_category_name": "informatica_acessorios", "product_name_lenght": "48", "product_description_lenght": "894", "product_photos_qty": "1", "product_weight_g": "533", "product_length_cm": "22", "product_height_cm": "11", "product_width_cm": "20"}]
+sellers: [{"seller_id": "de722cd6dad950a92b7d4f82673f8833", "seller_zip_code_prefix": "51250", "seller_city": "recife", "seller_state": "PE"}]
+---
+customer_id: a0892e58068ec37cc251d80356413666
+order_status: delivered
+order_purchase_timestamp: 2017-11-30 11:16:17
+order_approved_at: 2017-11-30 11:42:25
+order_delivered_carrier_date: 2017-12-06 12:05:15
+order_delivered_customer_date: 2017-12-21 01:07:13
+order_estimated_delivery_date: 2018-01-02 00:00:00
+id: c9818293951fc66342b8f155714a22c9
+customers: [{"customer_id": "a0892e58068ec37cc251d80356413666", "customer_unique_id": "66abc694692ecbf8948d678eae91e81f", "customer_zip_code_prefix": "30850", "customer_city": "belo horizonte", "customer_state": "MG"}]
+items: [{"order_item_id": "1", "product_id": "06edb72f1e0c64b14c5b79353f7abea3", "seller_id": "391fc6631aebcf3004804e51b40bcf1e", "shipping_limit_date": "2017-12-11 11:30:32", "price": "39.99", "freight_value": "15.10"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "2", "payment_value": "55.09"}]
+reviews: [{"review_id": "3151fa018c814b6ce2862e6ef7a94890", "review_score": "3", "review_creation_date": "2017-12-21 00:00:00", "review_answer_timestamp": "2017-12-21 22:45:08"}]
+products: [{"product_id": "06edb72f1e0c64b14c5b79353f7abea3", "product_category_name": "cama_mesa_banho", "product_name_lenght": "39", "product_description_lenght": "161", "product_photos_qty": "2", "product_weight_g": "350", "product_length_cm": "25", "product_height_cm": "8", "product_width_cm": "19"}]
+sellers: [{"seller_id": "391fc6631aebcf3004804e51b40bcf1e", "seller_zip_code_prefix": "14940", "seller_city": "ibitinga", "seller_state": "SP"}]
+---
+customer_id: 3f9a4c8e809a1b5d0bec58626162cbe5
+order_status: delivered
+order_purchase_timestamp: 2018-07-21 08:42:03
+order_approved_at: 2018-07-21 08:50:14
+order_delivered_carrier_date: 2018-07-26 13:09:00
+order_delivered_customer_date: 2018-07-30 18:51:16
+order_estimated_delivery_date: 2018-08-08 00:00:00
+id: 27985bef55ec339f228456aa727e3e87
+customers: [{"customer_id": "3f9a4c8e809a1b5d0bec58626162cbe5", "customer_unique_id": "cda981f980124adf348c1a016c09fd6b", "customer_zip_code_prefix": "13274", "customer_city": "valinhos", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "04ea63ab87df726ebf45c0982dd90a1f", "seller_id": "855668e0971d4dfd7bef1b6a4133b41b", "shipping_limit_date": "2018-08-01 08:50:14", "price": "63.99", "freight_value": "8.61"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "72.60"}]
+reviews: [{"review_id": "6896fec742bbeaae9c8a547fa8506faf", "review_score": "3", "review_creation_date": "2018-07-31 00:00:00", "review_answer_timestamp": "2018-07-31 22:05:31"}]
+products: [{"product_id": "04ea63ab87df726ebf45c0982dd90a1f", "product_category_name": "bebes", "product_name_lenght": "47", "product_description_lenght": "1059", "product_photos_qty": "4", "product_weight_g": "450", "product_length_cm": "30", "product_height_cm": "6", "product_width_cm": "23"}]
+sellers: [{"seller_id": "855668e0971d4dfd7bef1b6a4133b41b", "seller_zip_code_prefix": "13257", "seller_city": "itatiba", "seller_state": "SP"}]
+---
+customer_id: 2f8d6af8cb3875d6964eb4b5eff3a718
+order_status: delivered
+order_purchase_timestamp: 2017-11-21 22:34:18
+order_approved_at: 2017-11-21 22:48:20
+order_delivered_carrier_date: 2017-11-22 20:28:57
+order_delivered_customer_date: 2017-11-24 20:26:51
+order_estimated_delivery_date: 2017-12-13 00:00:00
+id: 9045fa841de3514ce900f5fc869d9b1f
+customers: [{"customer_id": "2f8d6af8cb3875d6964eb4b5eff3a718", "customer_unique_id": "98a46f046c9ffe7964933b1f80311904", "customer_zip_code_prefix": "06190", "customer_city": "osasco", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "0a37e05528984f47c754837344732fbb", "seller_id": "ccc4bbb5f32a6ab2b7066a4130f114e3", "shipping_limit_date": "2017-11-30 22:48:20", "price": "1074.38", "freight_value": "21.27"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "5", "payment_value": "1095.65"}]
+reviews: [{"review_id": "d7ea8e9e8fc726f6678a1ad324ed576f", "review_score": "5", "review_creation_date": "2017-11-25 00:00:00", "review_answer_timestamp": "2017-11-27 23:08:29"}]
+products: [{"product_id": "0a37e05528984f47c754837344732fbb", "product_category_name": "beleza_saude", "product_name_lenght": "58", "product_description_lenght": "3897", "product_photos_qty": "2", "product_weight_g": "800", "product_length_cm": "40", "product_height_cm": "20", "product_width_cm": "30"}]
+sellers: [{"seller_id": "ccc4bbb5f32a6ab2b7066a4130f114e3", "seller_zip_code_prefix": "80310", "seller_city": "curitiba", "seller_state": "PR"}]
+---
+customer_id: 306ffddde392e35b10426da5eb197e26
+order_status: delivered
+order_purchase_timestamp: 2017-12-04 21:45:23
+order_approved_at: 2017-12-05 08:41:18
+order_delivered_carrier_date: 2017-12-05 21:42:33
+order_delivered_customer_date: 2017-12-11 16:41:56
+order_estimated_delivery_date: 2017-12-20 00:00:00
+id: 34c2e5cfc0bbfadbe4ed3e527e38e17e
+customers: [{"customer_id": "306ffddde392e35b10426da5eb197e26", "customer_unique_id": "7c2d59bee4efdc79ffa3dfbd0a1113e5", "customer_zip_code_prefix": "04111", "customer_city": "sao paulo", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "32ce8729ae3e7d91243934373ab532ec", "seller_id": "1127b7f2594683f2510f1c2c834a486b", "shipping_limit_date": "2017-12-11 08:30:50", "price": "48.95", "freight_value": "9.34"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "58.29"}]
+reviews: [{"review_id": "dec70dc5d4ae4181e68cc4c6b1068353", "review_score": "5", "review_creation_date": "2017-12-12 00:00:00", "review_answer_timestamp": "2017-12-13 12:52:12"}]
+products: [{"product_id": "32ce8729ae3e7d91243934373ab532ec", "product_category_name": "ferramentas_jardim", "product_name_lenght": "55", "product_description_lenght": "199", "product_photos_qty": "1", "product_weight_g": "850", "product_length_cm": "34", "product_height_cm": "3", "product_width_cm": "15"}]
+sellers: [{"seller_id": "1127b7f2594683f2510f1c2c834a486b", "seller_zip_code_prefix": "13087", "seller_city": "campinas", "seller_state": "SP"}]
+---
+customer_id: d73ee7b90a120f091a66715a34196d31
+order_status: delivered
+order_purchase_timestamp: 2018-07-29 11:18:31
+order_approved_at: 2018-07-30 18:31:21
+order_delivered_carrier_date: 2018-07-31 14:30:00
+order_delivered_customer_date: 2018-08-03 16:37:37
+order_estimated_delivery_date: 2018-08-20 00:00:00
+id: 5adc5247dae5445e0e95b51b2d29ebdd
+customers: [{"customer_id": "d73ee7b90a120f091a66715a34196d31", "customer_unique_id": "c5f6cb97cd0c81529b9e8a239274f898", "customer_zip_code_prefix": "06414", "customer_city": "barueri", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "e24c96c234ee0f2b0947bd394ec402ca", "seller_id": "dbc22125167c298ef99da25668e1011f", "shipping_limit_date": "2018-08-01 16:24:52", "price": "104.60", "freight_value": "15.80"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "120.40"}]
+reviews: [{"review_id": "d6de7a7663259193181adf265a81bb3b", "review_score": "5", "review_creation_date": "2018-08-04 00:00:00", "review_answer_timestamp": "2018-08-05 14:14:27"}]
+products: [{"product_id": "e24c96c234ee0f2b0947bd394ec402ca", "product_category_name": "malas_acessorios", "product_name_lenght": "55", "product_description_lenght": "956", "product_photos_qty": "1", "product_weight_g": "1900", "product_length_cm": "48", "product_height_cm": "10", "product_width_cm": "33"}]
+sellers: [{"seller_id": "dbc22125167c298ef99da25668e1011f", "seller_zip_code_prefix": "37564", "seller_city": "borda da mata", "seller_state": "MG"}]
+---
+customer_id: 3aa3f654a4fae1c0c53fcd842e47aaa1
+order_status: delivered
+order_purchase_timestamp: 2018-02-18 22:08:38
+order_approved_at: 2018-02-18 23:26:57
+order_delivered_carrier_date: 2018-02-20 22:18:49
+order_delivered_customer_date: 2018-03-02 18:37:54
+order_estimated_delivery_date: 2018-03-16 00:00:00
+id: f0536754654db1ab9ce4d7c1d369276b
+customers: [{"customer_id": "3aa3f654a4fae1c0c53fcd842e47aaa1", "customer_unique_id": "444a1178cb8585b8401f639468ead07c", "customer_zip_code_prefix": "26550", "customer_city": "mesquita", "customer_state": "RJ"}]
+items: [{"order_item_id": "1", "product_id": "c43b6a788906608b6116ed8198dae762", "seller_id": "fb89df7f89fd1b8f03fa2acca1ba7364", "shipping_limit_date": "2018-02-22 23:26:57", "price": "57.00", "freight_value": "16.84"}, {"order_item_id": "2", "product_id": "c43b6a788906608b6116ed8198dae762", "seller_id": "fb89df7f89fd1b8f03fa2acca1ba7364", "shipping_limit_date": "2018-02-22 23:26:57", "price": "57.00", "freight_value": "16.84"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "3", "payment_value": "147.68"}]
+reviews: [{"review_id": "507abf30b3c07f378435c96db2f7e764", "review_score": "2", "review_creation_date": "2018-03-03 00:00:00", "review_answer_timestamp": "2018-03-03 23:37:30"}]
+products: [{"product_id": "c43b6a788906608b6116ed8198dae762", "product_category_name": "beleza_saude", "product_name_lenght": "22", "product_description_lenght": "1451", "product_photos_qty": "1", "product_weight_g": "400", "product_length_cm": "16", "product_height_cm": "25", "product_width_cm": "15"}]
+sellers: [{"seller_id": "fb89df7f89fd1b8f03fa2acca1ba7364", "seller_zip_code_prefix": "85853", "seller_city": "foz do iguacu", "seller_state": "PR"}]
+---
+customer_id: 3e1180884767238f00a30b9bc529783d
+order_status: delivered
+order_purchase_timestamp: 2018-05-09 13:05:32
+order_approved_at: 2018-05-10 17:38:07
+order_delivered_carrier_date: 2018-05-11 13:02:00
+order_delivered_customer_date: 2018-05-17 20:41:39
+order_estimated_delivery_date: 2018-05-30 00:00:00
+id: 18c1040bac4b6a31a10b6d4201072ce2
+customers: [{"customer_id": "3e1180884767238f00a30b9bc529783d", "customer_unique_id": "7038565fb9bd5d66ded7e16c7ce02461", "customer_zip_code_prefix": "72450", "customer_city": "brasilia", "customer_state": "DF"}]
+items: [{"order_item_id": "1", "product_id": "b59b5899ecf4bcc294a72fdd48adaa94", "seller_id": "562fc2f2c2863ab7e79a9e4388a58a14", "shipping_limit_date": "2018-05-16 17:31:43", "price": "29.99", "freight_value": "15.23"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "4", "payment_value": "45.22"}]
+reviews: [{"review_id": "a44891f74fe94f29dbbfa6f7b60cceba", "review_score": "5", "review_creation_date": "2018-05-18 00:00:00", "review_answer_timestamp": "2018-05-21 19:13:32"}]
+products: [{"product_id": "b59b5899ecf4bcc294a72fdd48adaa94", "product_category_name": "telefonia", "product_name_lenght": "55", "product_description_lenght": "419", "product_photos_qty": "3", "product_weight_g": "225", "product_length_cm": "17", "product_height_cm": "6", "product_width_cm": "13"}]
+sellers: [{"seller_id": "562fc2f2c2863ab7e79a9e4388a58a14", "seller_zip_code_prefix": "13070", "seller_city": "campinas", "seller_state": "SP"}]
+---
+customer_id: ee4919c10e807a1ac1d48c9314950830
+order_status: delivered
+order_purchase_timestamp: 2017-07-25 21:33:46
+order_approved_at: 2017-07-25 21:45:14
+order_delivered_carrier_date: 2017-07-26 14:27:50
+order_delivered_customer_date: 2017-08-01 17:34:56
+order_estimated_delivery_date: 2017-08-14 00:00:00
+id: 9cb058418ca948d8b6c3f369d031ab90
+customers: [{"customer_id": "ee4919c10e807a1ac1d48c9314950830", "customer_unique_id": "6410fc47b07ce0eba57124655246f19c", "customer_zip_code_prefix": "08465", "customer_city": "sao paulo", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "5411e9269501a870cabf632f05655131", "seller_id": "3d871de0142ce09b7081e2b9d1733cb1", "shipping_limit_date": "2017-07-31 21:45:14", "price": "99.00", "freight_value": "13.71"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "4", "payment_value": "112.71"}]
+reviews: [{"review_id": "4dc0971d78c949606de7cfc35dae908e", "review_score": "5", "review_creation_date": "2017-08-02 00:00:00", "review_answer_timestamp": "2017-08-02 23:33:21"}]
+products: [{"product_id": "5411e9269501a870cabf632f05655131", "product_category_name": "papelaria", "product_name_lenght": "57", "product_description_lenght": "396", "product_photos_qty": "3", "product_weight_g": "6550", "product_length_cm": "38", "product_height_cm": "30", "product_width_cm": "28"}]
+sellers: [{"seller_id": "3d871de0142ce09b7081e2b9d1733cb1", "seller_zip_code_prefix": "13232", "seller_city": "campo limpo paulista", "seller_state": "SP"}]
+---
+customer_id: 1314dcf9eabbe2717be59c886a3bde74
+order_status: delivered
+order_purchase_timestamp: 2018-05-30 20:25:38
+order_approved_at: 2018-05-30 20:55:18
+order_delivered_carrier_date: 2018-06-04 07:00:00
+order_delivered_customer_date: 2018-06-08 23:05:28
+order_estimated_delivery_date: 2018-07-11 00:00:00
+id: f66a5fefcb2773c75713ad0742801b50
+customers: [{"customer_id": "1314dcf9eabbe2717be59c886a3bde74", "customer_unique_id": "142dc6250eac579893595d9889411834", "customer_zip_code_prefix": "06865", "customer_city": "itapecerica da serra", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "3f935f9cacf1ef3e12e51f49fe7b62c3", "seller_id": "381c83fdca332ea6afd896da20bf6e4a", "shipping_limit_date": "2018-06-07 20:55:18", "price": "113.00", "freight_value": "15.67"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "8", "payment_value": "128.67"}]
+reviews: [{"review_id": "e758fd704bab6bac98f70ca63aca92df", "review_score": "5", "review_creation_date": "2018-06-09 00:00:00", "review_answer_timestamp": "2018-06-10 13:06:16"}]
+products: [{"product_id": "3f935f9cacf1ef3e12e51f49fe7b62c3", "product_category_name": "relogios_presentes", "product_name_lenght": "40", "product_description_lenght": "1291", "product_photos_qty": "1", "product_weight_g": "17175", "product_length_cm": "23", "product_height_cm": "13", "product_width_cm": "12"}]
+sellers: [{"seller_id": "381c83fdca332ea6afd896da20bf6e4a", "seller_zip_code_prefix": "80010", "seller_city": "curitiba", "seller_state": "PR"}]
+---
+customer_id: 481fddd031b883ec2b410fc6b4da759f
+order_status: delivered
+order_purchase_timestamp: 2018-08-19 17:22:11
+order_approved_at: 2018-08-20 12:30:20
+order_delivered_carrier_date: 2018-08-21 12:06:00
+order_delivered_customer_date: 2018-08-22 21:28:50
+order_estimated_delivery_date: 2018-08-29 00:00:00
+id: 5eb2d78f174daa47e90249a44e033aca
+customers: [{"customer_id": "481fddd031b883ec2b410fc6b4da759f", "customer_unique_id": "26a3a3beac7982e1aa9db8e0f4fc2c94", "customer_zip_code_prefix": "13256", "customer_city": "itatiba", "customer_state": "SP"}]
+items: [{"order_item_id": "1", "product_id": "69d5b1ade2329c97baa0869990fd5862", "seller_id": "2d2322d842118867781fc737e96d59a1", "shipping_limit_date": "2018-08-23 12:30:20", "price": "21.50", "freight_value": "8.90"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "1", "payment_value": "30.40"}]
+reviews: [{"review_id": "b52c039d944047a3e6e433da02ecf6b5", "review_score": "5", "review_creation_date": "2018-08-23 00:00:00", "review_answer_timestamp": "2018-08-24 00:38:38"}]
+products: [{"product_id": "69d5b1ade2329c97baa0869990fd5862", "product_category_name": "beleza_saude", "product_name_lenght": "59", "product_description_lenght": "821", "product_photos_qty": "2", "product_weight_g": "650", "product_length_cm": "21", "product_height_cm": "7", "product_width_cm": "12"}]
+sellers: [{"seller_id": "2d2322d842118867781fc737e96d59a1", "seller_zip_code_prefix": "05879", "seller_city": "sao paulo", "seller_state": "SP"}]
+---
+customer_id: 6676a459c2b773481c9dacde3c44c680
+order_status: delivered
+order_purchase_timestamp: 2016-10-08 08:25:32
+order_approved_at: 2016-10-08 09:10:46
+order_delivered_carrier_date: 2016-10-12 09:10:47
+order_delivered_customer_date: 2016-10-26 12:05:38
+order_estimated_delivery_date: 2016-11-30 00:00:00
+id: 38c5c2886f2aab75bb1ae3f79a3f300d
+customers: [{"customer_id": "6676a459c2b773481c9dacde3c44c680", "customer_unique_id": "4766fb51c287a3a3a67eae04ed0e75a4", "customer_zip_code_prefix": "81150", "customer_city": "curitiba", "customer_state": "PR"}]
+items: [{"order_item_id": "1", "product_id": "5a6b04657a4c5ee34285d1e4619a96b4", "seller_id": "ecccfa2bb93b34a3bf033cc5d1dcdc69", "shipping_limit_date": "2016-10-12 09:10:47", "price": "54.99", "freight_value": "9.49"}]
+payments: [{"payment_sequential": "1", "payment_type": "credit_card", "payment_installments": "3", "payment_value": "64.48"}]
+reviews: [{"review_id": "192bead3e18d277bd91a840df47155cd", "review_score": "5", "review_creation_date": "2016-10-27 00:00:00", "review_answer_timestamp": "2016-10-27 17:42:46"}]
+products: [{"product_id": "5a6b04657a4c5ee34285d1e4619a96b4", "product_category_name": "beleza_saude", "product_name_lenght": "34", "product_description_lenght": "1036", "product_photos_qty": "1", "product_weight_g": "1000", "product_length_cm": "16", "product_height_cm": "16", "product_width_cm": "16"}]
+sellers: [{"seller_id": "ecccfa2bb93b34a3bf033cc5d1dcdc69", "seller_zip_code_prefix": "81810", "seller_city": "curitiba", "seller_state": "PR"}]
+---

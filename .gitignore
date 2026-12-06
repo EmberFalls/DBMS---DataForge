@@ -1,0 +1,2 @@
+# Local pytest scratch databases and temporary test files
+.pytest-temp-root/

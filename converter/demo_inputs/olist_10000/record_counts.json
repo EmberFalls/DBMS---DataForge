@@ -1,0 +1,38 @@
+{
+  "csv": {
+    "olist_csv": 10000,
+    "olist_csv_customers": 10000,
+    "olist_csv_items": 11389,
+    "olist_csv_payments": 10366,
+    "olist_csv_products": 10383,
+    "olist_csv_reviews": 10049,
+    "olist_csv_sellers": 10149
+  },
+  "json": {
+    "olist_json": 10000,
+    "olist_json_customers": 10000,
+    "olist_json_items": 11389,
+    "olist_json_payments": 10366,
+    "olist_json_products": 10383,
+    "olist_json_reviews": 10049,
+    "olist_json_sellers": 10149
+  },
+  "xlsx": {
+    "olist_xlsx": 10000,
+    "olist_xlsx_customers": 10000,
+    "olist_xlsx_items": 11389,
+    "olist_xlsx_payments": 10366,
+    "olist_xlsx_products": 10383,
+    "olist_xlsx_reviews": 10049,
+    "olist_xlsx_sellers": 10149
+  },
+  "txt": {
+    "olist_txt": 10000,
+    "olist_txt_customers": 10000,
+    "olist_txt_items": 11389,
+    "olist_txt_payments": 10366,
+    "olist_txt_products": 10383,
+    "olist_txt_reviews": 10049,
+    "olist_txt_sellers": 10149
+  }
+}

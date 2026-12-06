@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "tables": {
+    "enrollment": {
+      "primary_key": ["student_id", "course_id"],
+      "normal_form": "3NF",
+      "dependencies_complete": true,
+      "functional_dependencies": [
+        {
+          "determinant": ["student_id"],
+          "dependent": ["student_name"]
+        },
+        {
+          "determinant": ["course_id"],
+          "dependent": ["course_name"]
+        }
+      ],
+      "unique": [["student_id", "course_id"]],
+      "not_null": ["student_id", "course_id"],
+      "checks": [
+        {"name": "ck_enrollment_grade", "column": "grade", "operator": ">=", "value": 0}
+      ],
+      "indexes": [
+        {"name": "idx_enrollment_course", "columns": ["course_id"]}
+      ]
+    }
+  }
+}

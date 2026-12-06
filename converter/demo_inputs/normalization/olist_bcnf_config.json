@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "tables": {
+    "olist_bcnf": {
+      "primary_key": [
+        "order_id",
+        "order_item_id"
+      ],
+      "normal_form": "BCNF",
+      "dependencies_complete": true,
+      "functional_dependencies": [
+        {
+          "determinant": [
+            "order_id"
+          ],
+          "dependent": [
+            "order_status",
+            "customer_id"
+          ]
+        },
+        {
+          "determinant": [
+            "order_id"
+          ],
+          "dependent": [
+            "customer_city"
+          ]
+        },
+        {
+          "determinant": [
+            "customer_id"
+          ],
+          "dependent": [
+            "customer_city"
+          ]
+        },
+        {
+          "determinant": [
+            "product_id"
+          ],
+          "dependent": [
+            "product_category_name"
+          ]
+        },
+        {
+          "determinant": [
+            "seller_id"
+          ],
+          "dependent": [
+            "seller_city"
+          ]
+        }
+      ]
+    }
+  }
+}

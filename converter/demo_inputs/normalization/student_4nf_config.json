@@ -1,0 +1,26 @@
+{
+  "format_version": 1,
+  "tables": {
+    "student_independent_facts": {
+      "primary_key": [
+        "student_id",
+        "hobby",
+        "language"
+      ],
+      "normal_form": "4NF",
+      "dependencies_complete": true,
+      "functional_dependencies": [],
+      "multivalued_dependencies": [
+        {
+          "determinant": [
+            "student_id"
+          ],
+          "dependent": [
+            "hobby"
+          ]
+        }
+      ],
+      "multivalued_dependencies_complete": true
+    }
+  }
+}

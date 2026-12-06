@@ -20,6 +20,13 @@ def test_generated_dml_includes_values_for_surrogate_primary_key():
     assert values[0][0] == 1
 
 
+def test_all_identifiers_are_quoted_and_backticks_escaped():
+    from engine.sql_generator import quote_identifier
+
+    assert quote_identifier("ordinary") == "`ordinary`"
+    assert quote_identifier("a`b") == "`a``b`"
+
+
 def test_mysql_dml_uses_mysql_placeholders_and_identifier_quotes():
     schema, table_data = normalize("order", CsvParser().parse(FIXTURES / "reserved_words.csv"))
     ddl = "\n".join(generate_ddl(schema))

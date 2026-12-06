@@ -22,3 +22,22 @@ def test_missing_key_gets_populated_and_links_child_rows():
     assert table_data["people"][0]["people_id"] == 1
     assert table_data["people_phones"][0]["people_id"] == 1
     assert schema.tables["people_phones"].get_primary_key().name == "people_phones_id"
+
+
+def test_generated_array_fields_do_not_overwrite_source_columns():
+    schema, table_data = normalize("people", [{
+        "name": "Rohan",
+        "phones": [{
+            "__df_parent_key_0": "source value",
+            "__df_array_position": 77,
+            "people_id": "source id",
+        }],
+    }])
+
+    child = schema.tables["people_phones"]
+    row = table_data["people_phones"][0]
+    assert row["__df_parent_key_0"] == "source value"
+    assert row["__df_array_position"] == 77
+    assert row["people_id"] == "source id"
+    generated_fk = next(fk for fk in child.foreign_keys if fk.referenced_table == "people")
+    assert row[generated_fk.columns[0]] == table_data["people"][0]["people_id"]

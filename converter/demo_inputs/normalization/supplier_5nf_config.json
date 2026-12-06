@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "tables": {
+    "supplier_part_project": {
+      "primary_key": [
+        "supplier",
+        "part",
+        "project"
+      ],
+      "normal_form": "5NF",
+      "dependencies_complete": true,
+      "functional_dependencies": [],
+      "multivalued_dependencies": [],
+      "multivalued_dependencies_complete": true,
+      "join_dependencies": [
+        {
+          "projections": [
+            [
+              "supplier",
+              "part"
+            ],
+            [
+              "supplier",
+              "project"
+            ],
+            [
+              "part",
+              "project"
+            ]
+          ]
+        }
+      ],
+      "join_dependencies_complete": true
+    }
+  }
+}

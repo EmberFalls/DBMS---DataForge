@@ -1,0 +1,42 @@
+[
+  {
+    "supplier": "Supplier-A",
+    "part": "Part-Red",
+    "project": "Project-North"
+  },
+  {
+    "supplier": "Supplier-A",
+    "part": "Part-Red",
+    "project": "Project-South"
+  },
+  {
+    "supplier": "Supplier-A",
+    "part": "Part-Blue",
+    "project": "Project-North"
+  },
+  {
+    "supplier": "Supplier-A",
+    "part": "Part-Blue",
+    "project": "Project-South"
+  },
+  {
+    "supplier": "Supplier-B",
+    "part": "Part-Red",
+    "project": "Project-North"
+  },
+  {
+    "supplier": "Supplier-B",
+    "part": "Part-Red",
+    "project": "Project-South"
+  },
+  {
+    "supplier": "Supplier-B",
+    "part": "Part-Blue",
+    "project": "Project-North"
+  },
+  {
+    "supplier": "Supplier-B",
+    "part": "Part-Blue",
+    "project": "Project-South"
+  }
+]

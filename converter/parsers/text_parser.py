@@ -6,7 +6,7 @@ from pathlib import Path
 
 from parsers.base import DataParser
 
-LINE_PATTERN = re.compile(r"^\s*(?P<key>[\w\s]+?)\s*[:=]\s*(?P<value>.*?)\s*$")
+LINE_PATTERN = re.compile(r"^\s*(?P<key>[^:=]+?)\s*[:=]\s*(?P<value>.*?)\s*$")
 RECORD_SEPARATOR = re.compile(r"^\s*---+\s*$")
 
 
@@ -15,18 +15,26 @@ class TextParser(DataParser):
         records: list[dict] = []
         current: dict = {}
         with file_path.open("r", encoding="utf-8") as input_file:
-            for raw_line in input_file:
-                line = raw_line.rstrip("\n")
+            for line_number, raw_line in enumerate(input_file, start=1):
+                line = raw_line.rstrip("\r\n")
                 if not line.strip() or RECORD_SEPARATOR.match(line):
                     if current:
                         records.append(current)
                         current = {}
                     continue
                 match = LINE_PATTERN.match(line)
-                if match:
-                    current[match.group("key").strip()] = self._try_json_decode(
-                        match.group("value").strip()
+                if not match:
+                    raise ValueError(
+                        f"Text input line {line_number} is not a key-value entry: {line!r}"
                     )
+                key = match.group("key").strip()
+                if not key:
+                    raise ValueError(f"Text input line {line_number} has an empty key")
+                if key in current:
+                    raise ValueError(
+                        f"Text input line {line_number} repeats key {key!r} in one record"
+                    )
+                current[key] = self._try_json_decode(match.group("value").strip())
         if current:
             records.append(current)
         return records

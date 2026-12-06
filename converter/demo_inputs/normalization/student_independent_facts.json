@@ -1,0 +1,72 @@
+[
+  {
+    "student_id": "STU-101",
+    "hobby": "chess",
+    "language": "English"
+  },
+  {
+    "student_id": "STU-101",
+    "hobby": "chess",
+    "language": "Hindi"
+  },
+  {
+    "student_id": "STU-101",
+    "hobby": "cycling",
+    "language": "English"
+  },
+  {
+    "student_id": "STU-101",
+    "hobby": "cycling",
+    "language": "Hindi"
+  },
+  {
+    "student_id": "STU-101",
+    "hobby": "photography",
+    "language": "English"
+  },
+  {
+    "student_id": "STU-101",
+    "hobby": "photography",
+    "language": "Hindi"
+  },
+  {
+    "student_id": "STU-205",
+    "hobby": "music",
+    "language": "English"
+  },
+  {
+    "student_id": "STU-205",
+    "hobby": "music",
+    "language": "French"
+  },
+  {
+    "student_id": "STU-205",
+    "hobby": "trekking",
+    "language": "English"
+  },
+  {
+    "student_id": "STU-205",
+    "hobby": "trekking",
+    "language": "French"
+  },
+  {
+    "student_id": "STU-310",
+    "hobby": "coding",
+    "language": "Hindi"
+  },
+  {
+    "student_id": "STU-310",
+    "hobby": "coding",
+    "language": "Marathi"
+  },
+  {
+    "student_id": "STU-310",
+    "hobby": "gardening",
+    "language": "Hindi"
+  },
+  {
+    "student_id": "STU-310",
+    "hobby": "gardening",
+    "language": "Marathi"
+  }
+]
